@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zombie Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="ui">
+    <div id="menu" class="panel">
+      <!-- HOME -->
+      <div id="menuHome">
+        <h1>Zombie Runner</h1>
+
+        <label>
+          Username
+          <input id="nameInput" maxlength="16" placeholder="Enter name..." />
+        </label>
+
+        <div class="row">
+          <label class="check">
+            <input type="checkbox" id="soundToggle" checked />
+            Sound
+          </label>
+          <div id="bestScore" class="small"></div>
+        </div>
+
+        <button id="startBtn">Start</button>
+        <button id="howBtn" class="secondary">How to Play</button>
+        <button id="creditsBtn" class="secondary">Credits</button>
+
+        <p class="hint">Jump = W/↑, Shoot = Space/Click, Reload = R</p>
+      </div>
+
+      <!-- HOW TO -->
+      <div id="menuHow" style="display:none;">
+        <h2>How to Play</h2>
+        <ul class="list">
+          <li>Auto-run. Dodge zombies and survive as long as possible.</li>
+          <li>Shoot: <b>Space</b> or <b>Mouse Click</b></li>
+          <li>Reload: <b>R</b></li>
+          <li>Jump: <b>W</b> / <b>↑</b></li>
+          <li>Pickups: <b>Ammo</b>, <b>Medkit</b>, <b>Weapon Upgrade</b></li>
+          <li>Every <b>500m</b> a <b>Boss</b> appears.</li>
+          <li>Find the <b>dog</b> and choose upgrades to get stronger.</li>
+        </ul>
+        <button id="backFromHow" class="secondary">Back</button>
+      </div>
+
+      <!-- CREDITS -->
+      <div id="menuCredits" style="display:none;">
+        <h2>Credits</h2>
+        <p class="small">
+          Made in HTML Canvas + JavaScript in VS Code.<br/>
+          Next: add sprites, animations, and real cutscene images.
+        </p>
+        <button id="backFromCredits" class="secondary">Back</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
